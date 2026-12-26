@@ -1,0 +1,12 @@
+{
+  "name": "my-first-api",
+  "version": "1.0.0",
+  "description": "A Product CRUD API using Express.js with in-memory storage",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
